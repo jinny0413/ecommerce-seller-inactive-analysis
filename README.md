@@ -32,6 +32,7 @@
 - 전체 주문 중 텍스트 리뷰가 작성된 약 41%를 중심으로 원인을 분석해 불만 고객 비중이 높게 반영될 수 있으나, 전체 평점 통계 검정으로 큰 추세를 먼저 검증한 뒤 정성적 원인 파악 용도로 활용했습니다.
 
 ### 파일 구성 (Repository Structure)
-- `01_cohort_analysis.sql`: 셀러 코호트 및 매출·평점 집계 SQL 쿼리
-- `02_statistical_hypothesis.ipynb`: Welch's t-test, Mann-Whitney U 검정 및 KoNLPy 리뷰 키워드 분석 코드
-- `03_olist_portfolio_final.pdf`: 프로젝트 전체 발표 자료 (13p)
+- `01_cohort_analysis.sql`: 셀러 코호트별 매출·평점 집계 SQL 쿼리
+- `02_statistical_hypothesis.ipynb`: Welch's t-test, Mann-Whitney U 검정
+- `03_review_text_keyword.ipynb` : KoNLPy 리뷰 키워드 분석 코드
+- `04_olist_portfolio_final.pdf`: 프로젝트 전체 발표 자료 (13p)
