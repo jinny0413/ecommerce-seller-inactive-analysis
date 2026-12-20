@@ -1,7 +1,7 @@
 # 초기 셀러 50.8% 비활성 원인 규명 및 온보딩·CS 개선 전략
 
 > **데이터셋:** Brazilian E-Commerce Public Dataset (2017.01 ~ 2018.08)  
-> **사용 기술:** SQL, Python (`pandas`, `scipy`, `KoNLPy`), 통계 검정 (`Welch's t-test`, `Mann-Whitney U`) 
+> **사용 기술:** SQL, Python (`pandas`, `scipy`, `KoNLPy`), 통계 검정 (`Welch's t-test`, `Mann-Whitney U`)
 > **포트폴리오 PDF:** [전체 슬라이드 PDF 보기](./04_olist_portfolio_final.pdf)
 
 ---
