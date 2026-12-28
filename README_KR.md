@@ -1,4 +1,4 @@
-**[English](./README_EN.md)**
+**[README_English](./README_EN.md)**
 
 
 # 초기 셀러 50.8% 비활성 원인 규명 및 온보딩·CS 개선 전략
@@ -50,3 +50,4 @@
 - `03_review_text_keyword.ipynb` : KoNLPy 리뷰 키워드 분석 코드
 - `04_Olist_Analysis_KR.pdf`: 프로젝트 전체 발표 자료_한글 (13p)
 - `05_Olist_Analysis_EN.pdf`: 프로젝트 전체 발표 자료_영문 (13p)
+- `README_EN.md`
