@@ -35,7 +35,7 @@ Revenue stagnation despite steady seller acquisition is likely driven by early s
 
 
 ### 04. Key Findings & Action Plan
-Extracted and categorized customer reviews specifically from early inactive sellers using KoNLPy (morpheme extraction → topic categorization → priority review analysis). The primary bottlenecks were **Delivery (5,414 mentions, avg. 3.06)** and **Communication (613 mentions; 402 response-related reviews, avg. 1.78)**. Rather than delivery delays alone, the lack of a clear resolution process with sellers—and customers' lack of visibility into how to resolve issues—emerged as the higher-priority problem.
+Extracted and categorized customer reviews specifically from early inactive sellers using KoNLPy (morpheme extraction → topic categorization → priority review analysis). The primary bottlenecks were **Delivery (5,414 mentions, avg. 3.06)** and **Communication (613 mentions; 366 response-related reviews, avg. 1.78)**. Rather than delivery delays alone, the lack of a clear resolution process with sellers—and customers' lack of visibility into how to resolve issues—emerged as the higher-priority problem.
 
 
 
