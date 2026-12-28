@@ -1,3 +1,6 @@
+**[English](./README_EN.md)**
+
+
 # 초기 셀러 50.8% 비활성 원인 규명 및 온보딩·CS 개선 전략
 
 > **데이터셋:** Brazilian E-Commerce Public Dataset (2017.01 ~ 2018.08)  
