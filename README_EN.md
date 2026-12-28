@@ -1,3 +1,5 @@
+**[한국어](./README_KR.md)**
+
 # Root Cause Analysis of 50.8% Early Seller Inactivity & Onboarding/CS Strategy
 
 - **Dataset:** Brazilian E-Commerce Public Dataset (2017.01 – 2018.08)
