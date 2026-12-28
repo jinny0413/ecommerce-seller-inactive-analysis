@@ -45,4 +45,5 @@
 - `01_cohort_analysis.sql`: 셀러 코호트별 매출·평점 집계 SQL 쿼리
 - `02_statistical_hypothesis.ipynb`: Welch's t-test, Mann-Whitney U 검정
 - `03_review_text_keyword.ipynb` : KoNLPy 리뷰 키워드 분석 코드
-- `04_olist_portfolio_final.pdf`: 프로젝트 전체 발표 자료 (13p)
+- `04_Olist_Analysis_KR.pdf`: 프로젝트 전체 발표 자료_한글 (13p)
+- `05_Olist_Analysis_EN.pdf`: 프로젝트 전체 발표 자료_영문 (13p)
